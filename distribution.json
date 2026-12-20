@@ -1,1 +1,26 @@
-
+{
+  "version": "1.0.0",
+  "discord": {
+    "clientId": "000000000000000000",
+    "smallImageText": "Fable Studio",
+    "smallImageKey": "fable",
+    "largeImageText": "Fable Studio",
+    "largeImageKey": "fable"
+  },
+  "rss": "https://github.com/metzablue/fable-studio.distribution",
+  "servers": [
+    {
+      "id": "fable-event",
+      "name": "Fable Studio Event",
+      "description": "Evento oficial de Fable Studio",
+      "icon": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/server-icon.png",
+      "version": "1.20.1",
+      "address": "localhost",
+      "minecraftVersion": "1.20.1",
+      "discord": "https://discord.com",
+      "mainServer": true,
+      "autoconnect": false,
+      "modules": []
+    }
+  ]
+}
