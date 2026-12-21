@@ -821,8 +821,8 @@
                     "name": "advancementplaques-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 2949,
-                        "MD5": "36dac7b5455e867cfe1043af42f843e1",
+                        "size": 3024,
+                        "MD5": "fbcb9e811eada0a09154da04a72f1ddc",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/advancementplaques-common.toml",
                         "path": "config/advancementplaques-common.toml"
                     }
@@ -832,8 +832,8 @@
                     "name": "alexscaves-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1865,
-                        "MD5": "bc054c7ce62ce208262e4b46eb707af3",
+                        "size": 1900,
+                        "MD5": "74e71cbc05402bd28f07a68bb7d11687",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/alexscaves-client.toml",
                         "path": "config/alexscaves-client.toml"
                     }
@@ -843,8 +843,8 @@
                     "name": "alexscaves-general.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 5966,
-                        "MD5": "32242c602b8600dd87288ed195d22076",
+                        "size": 6084,
+                        "MD5": "8c8e7794b876e01d3facffcea3f2e91b",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/alexscaves-general.toml",
                         "path": "config/alexscaves-general.toml"
                     }
@@ -1910,8 +1910,8 @@
                     "name": "alexsmobs.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 35481,
-                        "MD5": "2e755a862c114c64e42d2cbc216f37d5",
+                        "size": 36192,
+                        "MD5": "6b5567e6a3a903e0102c576899a33226",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/alexsmobs.toml",
                         "path": "config/alexsmobs.toml"
                     }
@@ -1921,8 +1921,8 @@
                     "name": "appleskin-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1337,
-                        "MD5": "cc9331640387a73d5a9444e444bb93d5",
+                        "size": 1361,
+                        "MD5": "96c41ff44a443916b2a59da9feef9950",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/appleskin-client.toml",
                         "path": "config/appleskin-client.toml"
                     }
@@ -1954,8 +1954,8 @@
                     "name": "biggerstacks-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 394,
-                        "MD5": "5650df0f6e1ce969f73ab29a429bda2b",
+                        "size": 417,
+                        "MD5": "0a53ee8b3c8b9963f42bef325791badc",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/biggerstacks-client.toml",
                         "path": "config/biggerstacks-client.toml"
                     }
@@ -1965,8 +1965,8 @@
                     "name": "biggerstacks-local.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 785,
-                        "MD5": "35588397c2e62bf19c3217fd4740a8d5",
+                        "size": 798,
+                        "MD5": "41560a08208e6c64a5f63aad76bd46be",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/biggerstacks-local.toml",
                         "path": "config/biggerstacks-local.toml"
                     }
@@ -1987,8 +1987,8 @@
                     "name": "blueprint-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 750,
-                        "MD5": "5517d0e8e3cc0259f9e0526d41c99482",
+                        "size": 770,
+                        "MD5": "274bf9121f5d934bbbb1a93fb65c40df",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/blueprint-client.toml",
                         "path": "config/blueprint-client.toml"
                     }
@@ -1998,8 +1998,8 @@
                     "name": "blueprint-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 603,
-                        "MD5": "a9f27e880e03745ef43a6bd4ecc52548",
+                        "size": 614,
+                        "MD5": "fb65738d716b26bd26d85764ebacecda",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/blueprint-common.toml",
                         "path": "config/blueprint-common.toml"
                     }
@@ -2009,8 +2009,8 @@
                     "name": "carryon-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 583,
-                        "MD5": "6c1101854b76fcb96687535b98a8218e",
+                        "size": 590,
+                        "MD5": "0b6ae0f2806ffd1f653c7c8613c409e1",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/carryon-client.toml",
                         "path": "config/carryon-client.toml"
                     }
@@ -2020,8 +2020,8 @@
                     "name": "carryon-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 7072,
-                        "MD5": "4cd7447b0cb9ef7bae5688b8fe532091",
+                        "size": 7153,
+                        "MD5": "df7191661a0b382b15fb527969a5cefd",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/carryon-common.toml",
                         "path": "config/carryon-common.toml"
                     }
@@ -2031,8 +2031,8 @@
                     "name": "citadel-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 636,
-                        "MD5": "0fb59aa0692626a785e18d0729133b97",
+                        "size": 648,
+                        "MD5": "f211eac94129201b25acdeee49218d43",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/citadel-common.toml",
                         "path": "config/citadel-common.toml"
                     }
@@ -2042,8 +2042,8 @@
                     "name": "comforts-server.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1815,
-                        "MD5": "a7993380fd78c7d8129abe122e128e56",
+                        "size": 1854,
+                        "MD5": "6bcc440943d65f953526c48dfc50338f",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/comforts-server.toml",
                         "path": "config/comforts-server.toml"
                     }
@@ -2053,8 +2053,8 @@
                     "name": "create-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 4264,
-                        "MD5": "ab39ff8313deea3816310d557619ae54",
+                        "size": 4397,
+                        "MD5": "d276f313790d54d07df0fbb1916f6350",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/create-client.toml",
                         "path": "config/create-client.toml"
                     }
@@ -2064,8 +2064,8 @@
                     "name": "create-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 148,
-                        "MD5": "b4921f5f493e86417f451cad5fba8c5e",
+                        "size": 157,
+                        "MD5": "7503e1571dd136604d3a78582d1a6cb0",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/create-common.toml",
                         "path": "config/create-common.toml"
                     }
@@ -2075,8 +2075,8 @@
                     "name": "curios-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 683,
-                        "MD5": "4101d9b9029ca0b9f97f0575391acf7a",
+                        "size": 706,
+                        "MD5": "67aaec1814836fed2d3e021c29ef6848",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/curios-client.toml",
                         "path": "config/curios-client.toml"
                     }
@@ -2086,8 +2086,8 @@
                     "name": "curios-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 156,
-                        "MD5": "c565a4d0c7b8411062ff46734a8df539",
+                        "size": 161,
+                        "MD5": "4e1978c603823135e91f736983a96649",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/curios-common.toml",
                         "path": "config/curios-common.toml"
                     }
@@ -2152,8 +2152,8 @@
                     "name": "explosiveenhancement.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 2082,
-                        "MD5": "e52047ac65d7b28d24991844c1c2d098",
+                        "size": 2150,
+                        "MD5": "e4f8d3ea2f3dee099a454a9df4653981",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/explosiveenhancement.toml",
                         "path": "config/explosiveenhancement.toml"
                     }
@@ -2603,8 +2603,8 @@
                     "name": "farmersdelight-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 471,
-                        "MD5": "b1efa256c1c29461c7a7ef4d3284ed02",
+                        "size": 478,
+                        "MD5": "cd9a64a5389139e573bbfb183153dc70",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/farmersdelight-client.toml",
                         "path": "config/farmersdelight-client.toml"
                     }
@@ -2614,8 +2614,8 @@
                     "name": "farmersdelight-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 3863,
-                        "MD5": "f200b9f8fa1a34348d3b716e39dfa339",
+                        "size": 3930,
+                        "MD5": "6a3569c558619c4c5eee563ea572cff7",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/farmersdelight-common.toml",
                         "path": "config/farmersdelight-common.toml"
                     }
@@ -2625,8 +2625,8 @@
                     "name": "flywheel-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 609,
-                        "MD5": "6aff3dc103ea577d0bb31bb1aff9dbb3",
+                        "size": 623,
+                        "MD5": "59fedd877097ce18fb97d173adb26125",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/flywheel-client.toml",
                         "path": "config/flywheel-client.toml"
                     }
@@ -2636,8 +2636,8 @@
                     "name": "fml.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1118,
-                        "MD5": "8db99420e94dd35db79a6a8a7b801696",
+                        "size": 1147,
+                        "MD5": "69de99a0b6537f52ae3c9c239d7f0e42",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/fml.toml",
                         "path": "config/fml.toml"
                     }
@@ -2647,8 +2647,8 @@
                     "name": "forge-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1602,
-                        "MD5": "975ed82390b8039c41cc82181a13a9e4",
+                        "size": 1628,
+                        "MD5": "94d0dcbf248b1ee18bf1266c672327a1",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/forge-client.toml",
                         "path": "config/forge-client.toml"
                     }
@@ -2713,8 +2713,8 @@
                     "name": "gravestone-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 212,
-                        "MD5": "458ae5843482bf90babe6d7ce8a1414a",
+                        "size": 217,
+                        "MD5": "29a842816e0d789a3568f21342225b28",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/gravestone-client.toml",
                         "path": "config/gravestone-client.toml"
                     }
@@ -2724,8 +2724,8 @@
                     "name": "handson_delight.properties",
                     "type": "File",
                     "artifact": {
-                        "size": 4204,
-                        "MD5": "f198f546452ce089018be3f110b1dd55",
+                        "size": 4275,
+                        "MD5": "e685e4c008913db115827ae36f983cd8",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/handson_delight.properties",
                         "path": "config/handson_delight.properties"
                     }
@@ -2735,8 +2735,8 @@
                     "name": "highlighter-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 701,
-                        "MD5": "aded201c98468f524746a0638134bef0",
+                        "size": 720,
+                        "MD5": "ac122f8b7d524dadfa4054a742c090e2",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/highlighter-common.toml",
                         "path": "config/highlighter-common.toml"
                     }
@@ -3197,8 +3197,8 @@
                     "name": "iceandfire-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 312,
-                        "MD5": "7709d7e0e10ff2fa2e29808bc87e58f9",
+                        "size": 321,
+                        "MD5": "bbd650bce0cc68ffde3ffc11d3fff376",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/iceandfire-client.toml",
                         "path": "config/iceandfire-client.toml"
                     }
@@ -3208,8 +3208,8 @@
                     "name": "iceandfire-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 15517,
-                        "MD5": "c762dc3a89f170ad2e5998ac7d9e7709",
+                        "size": 15912,
+                        "MD5": "40e4152c5acedea7ddd185b163e5fbab",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/iceandfire-common.toml",
                         "path": "config/iceandfire-common.toml"
                     }
@@ -3219,8 +3219,8 @@
                     "name": "irons_spellbooks-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 3496,
-                        "MD5": "ed936d50d23043555bee1df32914e0f3",
+                        "size": 3575,
+                        "MD5": "b60f4e412f784df9e3a1e3ad8f5683ba",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/irons_spellbooks-client.toml",
                         "path": "config/irons_spellbooks-client.toml"
                     }
@@ -3252,8 +3252,8 @@
                     "name": "itemborders-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 4194,
-                        "MD5": "dacd8d4904c233e286325fdb7b08c044",
+                        "size": 4243,
+                        "MD5": "b8412a221ecbb21a954d41b722f0175d",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/itemborders-common.toml",
                         "path": "config/itemborders-common.toml"
                     }
@@ -3505,8 +3505,8 @@
                     "name": "lootbeams-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 6831,
-                        "MD5": "7ee54cb0b489c705cafc9d4c35415ee9",
+                        "size": 7006,
+                        "MD5": "f7bdc6ac3a42aa25b26d321997038aed",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/lootbeams-client.toml",
                         "path": "config/lootbeams-client.toml"
                     }
@@ -3538,8 +3538,8 @@
                     "name": "meetyourfight-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 5692,
-                        "MD5": "8c47761ddd2c2548bbab53a423b7d954",
+                        "size": 5877,
+                        "MD5": "e7f3b278f31d8f485bc83ffbaf86f975",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/meetyourfight-common.toml",
                         "path": "config/meetyourfight-common.toml"
                     }
@@ -3560,8 +3560,8 @@
                     "name": "moonlight-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1014,
-                        "MD5": "b478ed326c155bb5102695eaf608be47",
+                        "size": 1027,
+                        "MD5": "12be1e89e835cca57c9017fa96f2d7e0",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/moonlight-client.toml",
                         "path": "config/moonlight-client.toml"
                     }
@@ -3571,8 +3571,8 @@
                     "name": "moonlight-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1010,
-                        "MD5": "4eeb1d192bd71a98c4ed178c5e6fc7f0",
+                        "size": 1023,
+                        "MD5": "00729a29d2b24292a06e174c24a3a831",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/moonlight-common.toml",
                         "path": "config/moonlight-common.toml"
                     }
@@ -3582,8 +3582,8 @@
                     "name": "mosaic_cosmetics-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 32,
-                        "MD5": "f25496a6ffb7b87cccafd7fe0c6836d0",
+                        "size": 34,
+                        "MD5": "8b9459594b795dcc482043c6018b758f",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/mosaic_cosmetics-client.toml",
                         "path": "config/mosaic_cosmetics-client.toml"
                     }
@@ -3615,8 +3615,8 @@
                     "name": "oculus.properties",
                     "type": "File",
                     "artifact": {
-                        "size": 246,
-                        "MD5": "4270742fe79511ef4381e5a59597e088",
+                        "size": 254,
+                        "MD5": "a8b5bfce9034ad8c7ddf0f73634e4ef4",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/oculus.properties",
                         "path": "config/oculus.properties"
                     }
@@ -3626,8 +3626,8 @@
                     "name": "ponder-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 599,
-                        "MD5": "1a06166427d7f947bbbd22b09aa2a8df",
+                        "size": 619,
+                        "MD5": "e923797057f201aaabb470187e768971",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/ponder-client.toml",
                         "path": "config/ponder-client.toml"
                     }
@@ -3659,8 +3659,8 @@
                     "name": "sophisticatedbackpacks-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 116,
-                        "MD5": "111ceedce24044b002f50efca5134d18",
+                        "size": 122,
+                        "MD5": "2c6eb54ca9cb7722ec68ffc73667b88b",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sophisticatedbackpacks-common.toml",
                         "path": "config/sophisticatedbackpacks-common.toml"
                     }
@@ -3670,8 +3670,8 @@
                     "name": "sophisticatedcore-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 467,
-                        "MD5": "fd9e0fc36f2dafa293fce43f553687a8",
+                        "size": 478,
+                        "MD5": "9b192028e54cc9ddfe9b11a23c16fec6",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sophisticatedcore-client.toml",
                         "path": "config/sophisticatedcore-client.toml"
                     }
@@ -3681,8 +3681,8 @@
                     "name": "sophisticatedcore-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 4030,
-                        "MD5": "8a96fde28509fcafd41d24e5109f0a19",
+                        "size": 4036,
+                        "MD5": "0cf3f38024c5d0b91137a798567f7eaf",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sophisticatedcore-common.toml",
                         "path": "config/sophisticatedcore-common.toml"
                     }
@@ -3791,8 +3791,8 @@
                     "name": "sullysmod-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 209,
-                        "MD5": "2e5207c54aee0e69f8a630063cbdbeb5",
+                        "size": 214,
+                        "MD5": "fa1223a11a3632709b0d142b98f4af93",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sullysmod-client.toml",
                         "path": "config/sullysmod-client.toml"
                     }
@@ -3802,8 +3802,8 @@
                     "name": "sullysmod-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 2162,
-                        "MD5": "a3396c6d14c2ca86e51e61a73ed96427",
+                        "size": 2229,
+                        "MD5": "c9febbecf272625d48db2a5068fc62c6",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sullysmod-common.toml",
                         "path": "config/sullysmod-common.toml"
                     }
@@ -3813,8 +3813,8 @@
                     "name": "supplementaries-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 9110,
-                        "MD5": "b25fee321fe6c13b5ff6f5a73e8f56a0",
+                        "size": 9370,
+                        "MD5": "ccf40d87eee58d99460056000c267207",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/supplementaries-client.toml",
                         "path": "config/supplementaries-client.toml"
                     }
@@ -3824,8 +3824,8 @@
                     "name": "supplementaries-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 24269,
-                        "MD5": "15eba3946317b71104cbf4c7743fbc7d",
+                        "size": 24952,
+                        "MD5": "426e3c999c6f53b82b56a71b40dfb62d",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/supplementaries-common.toml",
                         "path": "config/supplementaries-common.toml"
                     }
@@ -3835,8 +3835,8 @@
                     "name": "tia.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 252,
-                        "MD5": "c3939e3329b7632fb52dc3293c3ef2ee",
+                        "size": 262,
+                        "MD5": "1d529a0965b8c140e889ff105a3576e2",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/tia.toml",
                         "path": "config/tia.toml"
                     }
@@ -3857,8 +3857,8 @@
                     "name": "trashslot-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 743,
-                        "MD5": "75a37e8cbacda96000fd8af0c0f220a7",
+                        "size": 754,
+                        "MD5": "a12f1975f6c6ed25ed1d9d5c468802b7",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/trashslot-common.toml",
                         "path": "config/trashslot-common.toml"
                     }
@@ -3868,8 +3868,8 @@
                     "name": "treasurebags-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 420,
-                        "MD5": "2e539eb93521e2b3fd7ab1544a789cd1",
+                        "size": 431,
+                        "MD5": "c960d8448e48e2758ed9bb8d7f8996c0",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/treasurebags-common.toml",
                         "path": "config/treasurebags-common.toml"
                     }
@@ -3879,8 +3879,8 @@
                     "name": "treechop-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1589,
-                        "MD5": "4173ddad654f70fd2ccd768904ccac18",
+                        "size": 1625,
+                        "MD5": "d0bac6794125550786a02759e1a0f428",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/treechop-client.toml",
                         "path": "config/treechop-client.toml"
                     }
@@ -3890,8 +3890,8 @@
                     "name": "treechop-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 8674,
-                        "MD5": "614e7c04ac8cccab812d62711a51cde1",
+                        "size": 8869,
+                        "MD5": "981cc64304ed7f887a6888e7f72ffeab",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/treechop-common.toml",
                         "path": "config/treechop-common.toml"
                     }
@@ -3934,8 +3934,8 @@
                     "name": "waystones-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 6846,
-                        "MD5": "6c660dd3c39fa04f11ebaf8fb6145354",
+                        "size": 6956,
+                        "MD5": "f63942330c8c403974a68d64defaaa15",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/waystones-common.toml",
                         "path": "config/waystones-common.toml"
                     }
@@ -3960,6 +3960,347 @@
                         "url": "https://github.com/metzablue/fable-studio.distribution/releases/download/v1.0.0/watermedia_binaries-3.0.4.jar",
                         "path": "mods/watermedia_binaries-3.0.4.jar"
                     }
+                },
+                {
+                    "id": "net.minecraftforge:lowcodelanguage:1.20.1-47.4.32",
+                    "name": "Minecraft Forge 1.20.1-47.4.32",
+                    "type": "ForgeHosted",
+                    "artifact": {
+                        "size": 7395,
+                        "MD5": "37b4592f75030117cb8832ffaa661e96",
+                        "url": "https://maven.minecraftforge.net/net/minecraftforge/lowcodelanguage/1.20.1-47.4.32/lowcodelanguage-1.20.1-47.4.32.jar"
+                    },
+                    "subModules": [
+                        {
+                            "id": "1.20.1-forge-47.4.32",
+                            "name": "Forge 1.20.1-47.4.32 Version Manifest",
+                            "type": "VersionManifest",
+                            "artifact": {
+                                "size": 10858,
+                                "MD5": "80baccf6ea52266ab7f2035aced2711b",
+                                "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/forge/1.20.1-forge-47.4.32.json"
+                            }
+                        },
+                        {
+                            "id": "cpw.mods:securejarhandler:2.1.10",
+                            "name": "cpw.mods:securejarhandler:2.1.10",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 88749,
+                                "MD5": "d9ff48d1c68388270388b803fa42611e",
+                                "url": "https://maven.minecraftforge.net/cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar",
+                                "path": "cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm:9.9.1",
+                            "name": "org.ow2.asm:asm:9.9.1",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 126252,
+                                "MD5": "1888ad1f49038441bb2d12aa6dffe396",
+                                "url": "https://maven.minecraftforge.net/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar",
+                                "path": "org/ow2/asm/asm/9.9.1/asm-9.9.1.jar"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-commons:9.9.1",
+                            "name": "org.ow2.asm:asm-commons:9.9.1",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 75010,
+                                "MD5": "7e0ef716c43d92d29e666f820df24e2c",
+                                "url": "https://maven.minecraftforge.net/org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar",
+                                "path": "org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-tree:9.9.1",
+                            "name": "org.ow2.asm:asm-tree:9.9.1",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 51963,
+                                "MD5": "7eb17cd0d09b03fbe473e51edfc6e4d2",
+                                "url": "https://maven.minecraftforge.net/org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar",
+                                "path": "org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-util:9.9.1",
+                            "name": "org.ow2.asm:asm-util:9.9.1",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 94643,
+                                "MD5": "fd4d359daf227302ab9cefd36476ca72",
+                                "url": "https://maven.minecraftforge.net/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar",
+                                "path": "org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar"
+                            }
+                        },
+                        {
+                            "id": "org.ow2.asm:asm-analysis:9.9.1",
+                            "name": "org.ow2.asm:asm-analysis:9.9.1",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 35170,
+                                "MD5": "68bd4a0266ad181cfca3f1603401ca68",
+                                "url": "https://maven.minecraftforge.net/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar",
+                                "path": "org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:accesstransformers:8.0.4",
+                            "name": "net.minecraftforge:accesstransformers:8.0.4",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 77756,
+                                "MD5": "f0d3533f9437ba4428eaee9f28f7ecd9",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar",
+                                "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar"
+                            }
+                        },
+                        {
+                            "id": "org.antlr:antlr4-runtime:4.9.1",
+                            "name": "org.antlr:antlr4-runtime:4.9.1",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 337868,
+                                "MD5": "0dcc4b860d5d8d2852ab94d58c56ca2d",
+                                "url": "https://maven.minecraftforge.net/org/antlr/antlr4-runtime/4.9.1/antlr4-runtime-4.9.1.jar",
+                                "path": "org/antlr/antlr4-runtime/4.9.1/antlr4-runtime-4.9.1.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:eventbus:6.2.33",
+                            "name": "net.minecraftforge:eventbus:6.2.33",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 64014,
+                                "MD5": "0b419ea48f46de30ee4e6241e4fdf9d4",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/eventbus/6.2.33/eventbus-6.2.33.jar",
+                                "path": "net/minecraftforge/eventbus/6.2.33/eventbus-6.2.33.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:forgespi:7.0.1",
+                            "name": "net.minecraftforge:forgespi:7.0.1",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 29831,
+                                "MD5": "bd34d20287dc95201fe9475a8bbc2540",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar",
+                                "path": "net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:coremods:5.2.4",
+                            "name": "net.minecraftforge:coremods:5.2.4",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 31872,
+                                "MD5": "5295505357ba9b98450c5e3121f82191",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/coremods/5.2.4/coremods-5.2.4.jar",
+                                "path": "net/minecraftforge/coremods/5.2.4/coremods-5.2.4.jar"
+                            }
+                        },
+                        {
+                            "id": "cpw.mods:modlauncher:10.0.9",
+                            "name": "cpw.mods:modlauncher:10.0.9",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 130343,
+                                "MD5": "07507d18d72661f8ae6a5da75bbf35be",
+                                "url": "https://maven.minecraftforge.net/cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar",
+                                "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:unsafe:0.2.0",
+                            "name": "net.minecraftforge:unsafe:0.2.0",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 2834,
+                                "MD5": "2d1016ebe4c1a63dd50a59d26bd12db1",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar",
+                                "path": "net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:mergetool:1.1.5",
+                            "name": "net.minecraftforge:mergetool:1.1.5:api",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 2572,
+                                "MD5": "8df9c5bf87d004ddb884eca99bc2a4b1",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar",
+                                "path": "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar"
+                            }
+                        },
+                        {
+                            "id": "com.electronwill.night-config:core:3.6.4",
+                            "name": "com.electronwill.night-config:core:3.6.4",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 199834,
+                                "MD5": "d83ab07267e402131fb93d899a57f5cd",
+                                "url": "https://maven.minecraftforge.net/com/electronwill/night-config/core/3.6.4/core-3.6.4.jar",
+                                "path": "com/electronwill/night-config/core/3.6.4/core-3.6.4.jar"
+                            }
+                        },
+                        {
+                            "id": "com.electronwill.night-config:toml:3.6.4",
+                            "name": "com.electronwill.night-config:toml:3.6.4",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 31816,
+                                "MD5": "bc95d0709fff2164b01fd09fbc988be8",
+                                "url": "https://maven.minecraftforge.net/com/electronwill/night-config/toml/3.6.4/toml-3.6.4.jar",
+                                "path": "com/electronwill/night-config/toml/3.6.4/toml-3.6.4.jar"
+                            }
+                        },
+                        {
+                            "id": "org.apache.maven:maven-artifact:3.8.5",
+                            "name": "org.apache.maven:maven-artifact:3.8.5",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 58077,
+                                "MD5": "ce473b0d9fbfd10fe147f03fe8707d67",
+                                "url": "https://maven.minecraftforge.net/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar",
+                                "path": "org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar"
+                            }
+                        },
+                        {
+                            "id": "net.jodah:typetools:0.6.3",
+                            "name": "net.jodah:typetools:0.6.3",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 18281,
+                                "MD5": "d4a375bf382f726cf1a650ccb38a736c",
+                                "url": "https://maven.minecraftforge.net/net/jodah/typetools/0.6.3/typetools-0.6.3.jar",
+                                "path": "net/jodah/typetools/0.6.3/typetools-0.6.3.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecrell:terminalconsoleappender:1.2.0",
+                            "name": "net.minecrell:terminalconsoleappender:1.2.0",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 15977,
+                                "MD5": "679363fa893293791e55a21f81342f87",
+                                "url": "https://maven.minecraftforge.net/net/minecrell/terminalconsoleappender/1.2.0/terminalconsoleappender-1.2.0.jar",
+                                "path": "net/minecrell/terminalconsoleappender/1.2.0/terminalconsoleappender-1.2.0.jar"
+                            }
+                        },
+                        {
+                            "id": "org.jline:jline-reader:3.12.1",
+                            "name": "org.jline:jline-reader:3.12.1",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 150765,
+                                "MD5": "a2e7b012cd9802f83321187409174a94",
+                                "url": "https://maven.minecraftforge.net/org/jline/jline-reader/3.12.1/jline-reader-3.12.1.jar",
+                                "path": "org/jline/jline-reader/3.12.1/jline-reader-3.12.1.jar"
+                            }
+                        },
+                        {
+                            "id": "org.jline:jline-terminal:3.12.1",
+                            "name": "org.jline:jline-terminal:3.12.1",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 211712,
+                                "MD5": "3c52be5ab5e3847be6e62269de924cb0",
+                                "url": "https://maven.minecraftforge.net/org/jline/jline-terminal/3.12.1/jline-terminal-3.12.1.jar",
+                                "path": "org/jline/jline-terminal/3.12.1/jline-terminal-3.12.1.jar"
+                            }
+                        },
+                        {
+                            "id": "org.spongepowered:mixin:0.8.5",
+                            "name": "org.spongepowered:mixin:0.8.5",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 1089277,
+                                "MD5": "19b3a2ae9e445a6e626fd7d1648cfcb8",
+                                "url": "https://maven.minecraftforge.net/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar",
+                                "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar"
+                            }
+                        },
+                        {
+                            "id": "org.openjdk.nashorn:nashorn-core:15.4",
+                            "name": "org.openjdk.nashorn:nashorn-core:15.4",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 2167292,
+                                "MD5": "a9b3360e6a486cf62c1952c7816b7d97",
+                                "url": "https://maven.minecraftforge.net/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar",
+                                "path": "org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:JarJarSelector:0.3.19",
+                            "name": "net.minecraftforge:JarJarSelector:0.3.19",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 17374,
+                                "MD5": "2bb6cbe0e6c6fbcd8f92d2e6b1ea678e",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar",
+                                "path": "net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:JarJarMetadata:0.3.19",
+                            "name": "net.minecraftforge:JarJarMetadata:0.3.19",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 15895,
+                                "MD5": "9633546d299d4282ca68d10582be1c8f",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar",
+                                "path": "net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar"
+                            }
+                        },
+                        {
+                            "id": "cpw.mods:bootstraplauncher:1.1.2",
+                            "name": "cpw.mods:bootstraplauncher:1.1.2",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 8284,
+                                "MD5": "48f5255aa337344c467c0150d347813d",
+                                "url": "https://maven.minecraftforge.net/cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar",
+                                "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:JarJarFileSystems:0.3.19",
+                            "name": "net.minecraftforge:JarJarFileSystems:0.3.19",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 32195,
+                                "MD5": "c2be1a88b63eb1b58b00ab6e498cd97d",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar",
+                                "path": "net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:fmlloader:1.20.1-47.4.32",
+                            "name": "net.minecraftforge:fmlloader:1.20.1-47.4.32",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 270956,
+                                "MD5": "4faa20e89c9393dc14b552d110ffef16",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.20.1-47.4.32/fmlloader-1.20.1-47.4.32.jar",
+                                "path": "net/minecraftforge/fmlloader/1.20.1-47.4.32/fmlloader-1.20.1-47.4.32.jar"
+                            }
+                        },
+                        {
+                            "id": "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.32",
+                            "name": "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.32",
+                            "type": "Library",
+                            "artifact": {
+                                "size": 170512,
+                                "MD5": "c9af965dfcf02150d3c7fc28a6ad88e1",
+                                "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.32/fmlearlydisplay-1.20.1-47.4.32.jar",
+                                "path": "net/minecraftforge/fmlearlydisplay/1.20.1-47.4.32/fmlearlydisplay-1.20.1-47.4.32.jar"
+                            }
+                        }
+                    ]
                 }
             ]
         }
