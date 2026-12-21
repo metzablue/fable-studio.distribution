@@ -821,8 +821,8 @@
                     "name": "advancementplaques-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 3024,
-                        "MD5": "fbcb9e811eada0a09154da04a72f1ddc",
+                        "size": 2949,
+                        "MD5": "36dac7b5455e867cfe1043af42f843e1",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/advancementplaques-common.toml",
                         "path": "config/advancementplaques-common.toml"
                     }
@@ -832,8 +832,8 @@
                     "name": "alexscaves-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1900,
-                        "MD5": "74e71cbc05402bd28f07a68bb7d11687",
+                        "size": 1865,
+                        "MD5": "bc054c7ce62ce208262e4b46eb707af3",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/alexscaves-client.toml",
                         "path": "config/alexscaves-client.toml"
                     }
@@ -843,8 +843,8 @@
                     "name": "alexscaves-general.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 6084,
-                        "MD5": "8c8e7794b876e01d3facffcea3f2e91b",
+                        "size": 5966,
+                        "MD5": "32242c602b8600dd87288ed195d22076",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/alexscaves-general.toml",
                         "path": "config/alexscaves-general.toml"
                     }
@@ -1910,8 +1910,8 @@
                     "name": "alexsmobs.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 36192,
-                        "MD5": "6b5567e6a3a903e0102c576899a33226",
+                        "size": 35481,
+                        "MD5": "2e755a862c114c64e42d2cbc216f37d5",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/alexsmobs.toml",
                         "path": "config/alexsmobs.toml"
                     }
@@ -1921,8 +1921,8 @@
                     "name": "appleskin-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1361,
-                        "MD5": "96c41ff44a443916b2a59da9feef9950",
+                        "size": 1337,
+                        "MD5": "cc9331640387a73d5a9444e444bb93d5",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/appleskin-client.toml",
                         "path": "config/appleskin-client.toml"
                     }
@@ -1954,8 +1954,8 @@
                     "name": "biggerstacks-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 417,
-                        "MD5": "0a53ee8b3c8b9963f42bef325791badc",
+                        "size": 394,
+                        "MD5": "5650df0f6e1ce969f73ab29a429bda2b",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/biggerstacks-client.toml",
                         "path": "config/biggerstacks-client.toml"
                     }
@@ -1965,8 +1965,8 @@
                     "name": "biggerstacks-local.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 798,
-                        "MD5": "41560a08208e6c64a5f63aad76bd46be",
+                        "size": 785,
+                        "MD5": "35588397c2e62bf19c3217fd4740a8d5",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/biggerstacks-local.toml",
                         "path": "config/biggerstacks-local.toml"
                     }
@@ -1976,8 +1976,8 @@
                     "name": "biggerstacks-rules.xml",
                     "type": "File",
                     "artifact": {
-                        "size": 299,
-                        "MD5": "e40f4029c748e098c21ef2261ef6bbec",
+                        "size": 290,
+                        "MD5": "0a5e904f49aa6eda6fd3058c8049bcd2",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/biggerstacks-rules.xml",
                         "path": "config/biggerstacks-rules.xml"
                     }
@@ -1987,8 +1987,8 @@
                     "name": "blueprint-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 770,
-                        "MD5": "274bf9121f5d934bbbb1a93fb65c40df",
+                        "size": 750,
+                        "MD5": "5517d0e8e3cc0259f9e0526d41c99482",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/blueprint-client.toml",
                         "path": "config/blueprint-client.toml"
                     }
@@ -1998,8 +1998,8 @@
                     "name": "blueprint-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 614,
-                        "MD5": "fb65738d716b26bd26d85764ebacecda",
+                        "size": 603,
+                        "MD5": "a9f27e880e03745ef43a6bd4ecc52548",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/blueprint-common.toml",
                         "path": "config/blueprint-common.toml"
                     }
@@ -2009,8 +2009,8 @@
                     "name": "carryon-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 590,
-                        "MD5": "0b6ae0f2806ffd1f653c7c8613c409e1",
+                        "size": 583,
+                        "MD5": "6c1101854b76fcb96687535b98a8218e",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/carryon-client.toml",
                         "path": "config/carryon-client.toml"
                     }
@@ -2020,8 +2020,8 @@
                     "name": "carryon-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 7153,
-                        "MD5": "df7191661a0b382b15fb527969a5cefd",
+                        "size": 7072,
+                        "MD5": "4cd7447b0cb9ef7bae5688b8fe532091",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/carryon-common.toml",
                         "path": "config/carryon-common.toml"
                     }
@@ -2031,8 +2031,8 @@
                     "name": "citadel-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 648,
-                        "MD5": "f211eac94129201b25acdeee49218d43",
+                        "size": 636,
+                        "MD5": "0fb59aa0692626a785e18d0729133b97",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/citadel-common.toml",
                         "path": "config/citadel-common.toml"
                     }
@@ -2042,8 +2042,8 @@
                     "name": "comforts-server.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1854,
-                        "MD5": "6bcc440943d65f953526c48dfc50338f",
+                        "size": 1815,
+                        "MD5": "a7993380fd78c7d8129abe122e128e56",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/comforts-server.toml",
                         "path": "config/comforts-server.toml"
                     }
@@ -2053,8 +2053,8 @@
                     "name": "create-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 4397,
-                        "MD5": "d276f313790d54d07df0fbb1916f6350",
+                        "size": 4264,
+                        "MD5": "ab39ff8313deea3816310d557619ae54",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/create-client.toml",
                         "path": "config/create-client.toml"
                     }
@@ -2064,8 +2064,8 @@
                     "name": "create-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 157,
-                        "MD5": "7503e1571dd136604d3a78582d1a6cb0",
+                        "size": 148,
+                        "MD5": "b4921f5f493e86417f451cad5fba8c5e",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/create-common.toml",
                         "path": "config/create-common.toml"
                     }
@@ -2075,8 +2075,8 @@
                     "name": "curios-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 706,
-                        "MD5": "67aaec1814836fed2d3e021c29ef6848",
+                        "size": 683,
+                        "MD5": "4101d9b9029ca0b9f97f0575391acf7a",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/curios-client.toml",
                         "path": "config/curios-client.toml"
                     }
@@ -2086,8 +2086,8 @@
                     "name": "curios-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 161,
-                        "MD5": "4e1978c603823135e91f736983a96649",
+                        "size": 156,
+                        "MD5": "c565a4d0c7b8411062ff46734a8df539",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/curios-common.toml",
                         "path": "config/curios-common.toml"
                     }
@@ -2108,8 +2108,8 @@
                     "name": "dynamic_fps.json",
                     "type": "File",
                     "artifact": {
-                        "size": 4,
-                        "MD5": "c443b04d0fc26b0a5a4573a78e0082a1",
+                        "size": 3,
+                        "MD5": "8a80554c91d9fca8acb82f023de02f11",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/dynamic_fps.json",
                         "path": "config/dynamic_fps.json"
                     }
@@ -2130,8 +2130,8 @@
                     "name": "embeddium-mixins.properties",
                     "type": "File",
                     "artifact": {
-                        "size": 275,
-                        "MD5": "8500a62c2fd4bc7bffc8ab58af2d82f0",
+                        "size": 269,
+                        "MD5": "a9176524f816153a7967217b53bb75a1",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/embeddium-mixins.properties",
                         "path": "config/embeddium-mixins.properties"
                     }
@@ -2141,8 +2141,8 @@
                     "name": "embeddium-options.json",
                     "type": "File",
                     "artifact": {
-                        "size": 880,
-                        "MD5": "e4848021194bc590c899276489a3440f",
+                        "size": 851,
+                        "MD5": "1d15d6fc42c8aa5cd5f1dde75b4ae5f3",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/embeddium-options.json",
                         "path": "config/embeddium-options.json"
                     }
@@ -2152,8 +2152,8 @@
                     "name": "explosiveenhancement.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 2150,
-                        "MD5": "e4f8d3ea2f3dee099a454a9df4653981",
+                        "size": 2082,
+                        "MD5": "e52047ac65d7b28d24991844c1c2d098",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/explosiveenhancement.toml",
                         "path": "config/explosiveenhancement.toml"
                     }
@@ -2603,8 +2603,8 @@
                     "name": "farmersdelight-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 478,
-                        "MD5": "cd9a64a5389139e573bbfb183153dc70",
+                        "size": 471,
+                        "MD5": "b1efa256c1c29461c7a7ef4d3284ed02",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/farmersdelight-client.toml",
                         "path": "config/farmersdelight-client.toml"
                     }
@@ -2614,8 +2614,8 @@
                     "name": "farmersdelight-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 3930,
-                        "MD5": "6a3569c558619c4c5eee563ea572cff7",
+                        "size": 3863,
+                        "MD5": "f200b9f8fa1a34348d3b716e39dfa339",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/farmersdelight-common.toml",
                         "path": "config/farmersdelight-common.toml"
                     }
@@ -2625,8 +2625,8 @@
                     "name": "flywheel-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 623,
-                        "MD5": "59fedd877097ce18fb97d173adb26125",
+                        "size": 609,
+                        "MD5": "6aff3dc103ea577d0bb31bb1aff9dbb3",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/flywheel-client.toml",
                         "path": "config/flywheel-client.toml"
                     }
@@ -2636,8 +2636,8 @@
                     "name": "fml.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1147,
-                        "MD5": "69de99a0b6537f52ae3c9c239d7f0e42",
+                        "size": 1118,
+                        "MD5": "8db99420e94dd35db79a6a8a7b801696",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/fml.toml",
                         "path": "config/fml.toml"
                     }
@@ -2647,8 +2647,8 @@
                     "name": "forge-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1628,
-                        "MD5": "94d0dcbf248b1ee18bf1266c672327a1",
+                        "size": 1602,
+                        "MD5": "975ed82390b8039c41cc82181a13a9e4",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/forge-client.toml",
                         "path": "config/forge-client.toml"
                     }
@@ -2658,8 +2658,8 @@
                     "name": "dungeons.snbt",
                     "type": "File",
                     "artifact": {
-                        "size": 3508,
-                        "MD5": "33dd34745390f812a1f8c721e70b53e9",
+                        "size": 3320,
+                        "MD5": "b3eb180b46b60807a7d5973759889c97",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/ftbquests/quests/chapters/dungeons.snbt",
                         "path": "config/ftbquests/quests/chapters/dungeons.snbt"
                     }
@@ -2669,8 +2669,8 @@
                     "name": "mapache_world.snbt",
                     "type": "File",
                     "artifact": {
-                        "size": 5416,
-                        "MD5": "a407308ab918dbce9605d9b52f74eb1b",
+                        "size": 5110,
+                        "MD5": "75c62d3d002ec5d97dc90e1336be4be0",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/ftbquests/quests/chapters/mapache_world.snbt",
                         "path": "config/ftbquests/quests/chapters/mapache_world.snbt"
                     }
@@ -2680,8 +2680,8 @@
                     "name": "tienda.snbt",
                     "type": "File",
                     "artifact": {
-                        "size": 1010,
-                        "MD5": "9fac719f2c76a092c2fb42e24da1220f",
+                        "size": 958,
+                        "MD5": "cc1d7768669ef390b480cdec3596f074",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/ftbquests/quests/chapters/tienda.snbt",
                         "path": "config/ftbquests/quests/chapters/tienda.snbt"
                     }
@@ -2691,8 +2691,8 @@
                     "name": "chapter_groups.snbt",
                     "type": "File",
                     "artifact": {
-                        "size": 130,
-                        "MD5": "7aa0a77116364a3f1772c74eff34228f",
+                        "size": 124,
+                        "MD5": "aafb349624f7f0c4fd681ff0917e795f",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/ftbquests/quests/chapter_groups.snbt",
                         "path": "config/ftbquests/quests/chapter_groups.snbt"
                     }
@@ -2702,8 +2702,8 @@
                     "name": "data.snbt",
                     "type": "File",
                     "artifact": {
-                        "size": 500,
-                        "MD5": "c7cdcbe57a9fa7ff9ff406fe42de6710",
+                        "size": 477,
+                        "MD5": "a929c050235bb7c18212a99f4fcd92ae",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/ftbquests/quests/data.snbt",
                         "path": "config/ftbquests/quests/data.snbt"
                     }
@@ -2713,8 +2713,8 @@
                     "name": "gravestone-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 217,
-                        "MD5": "29a842816e0d789a3568f21342225b28",
+                        "size": 212,
+                        "MD5": "458ae5843482bf90babe6d7ce8a1414a",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/gravestone-client.toml",
                         "path": "config/gravestone-client.toml"
                     }
@@ -2724,8 +2724,8 @@
                     "name": "handson_delight.properties",
                     "type": "File",
                     "artifact": {
-                        "size": 4275,
-                        "MD5": "e685e4c008913db115827ae36f983cd8",
+                        "size": 4204,
+                        "MD5": "f198f546452ce089018be3f110b1dd55",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/handson_delight.properties",
                         "path": "config/handson_delight.properties"
                     }
@@ -2735,8 +2735,8 @@
                     "name": "highlighter-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 720,
-                        "MD5": "ac122f8b7d524dadfa4054a742c090e2",
+                        "size": 701,
+                        "MD5": "aded201c98468f524746a0638134bef0",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/highlighter-common.toml",
                         "path": "config/highlighter-common.toml"
                     }
@@ -3197,8 +3197,8 @@
                     "name": "iceandfire-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 321,
-                        "MD5": "bbd650bce0cc68ffde3ffc11d3fff376",
+                        "size": 312,
+                        "MD5": "7709d7e0e10ff2fa2e29808bc87e58f9",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/iceandfire-client.toml",
                         "path": "config/iceandfire-client.toml"
                     }
@@ -3208,8 +3208,8 @@
                     "name": "iceandfire-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 15912,
-                        "MD5": "40e4152c5acedea7ddd185b163e5fbab",
+                        "size": 15517,
+                        "MD5": "c762dc3a89f170ad2e5998ac7d9e7709",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/iceandfire-common.toml",
                         "path": "config/iceandfire-common.toml"
                     }
@@ -3219,8 +3219,8 @@
                     "name": "irons_spellbooks-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 3575,
-                        "MD5": "b60f4e412f784df9e3a1e3ad8f5683ba",
+                        "size": 3496,
+                        "MD5": "ed936d50d23043555bee1df32914e0f3",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/irons_spellbooks-client.toml",
                         "path": "config/irons_spellbooks-client.toml"
                     }
@@ -3252,8 +3252,8 @@
                     "name": "itemborders-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 4243,
-                        "MD5": "b8412a221ecbb21a954d41b722f0175d",
+                        "size": 4194,
+                        "MD5": "dacd8d4904c233e286325fdb7b08c044",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/itemborders-common.toml",
                         "path": "config/itemborders-common.toml"
                     }
@@ -3329,8 +3329,8 @@
                     "name": "jei-client.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 16999,
-                        "MD5": "4caaed4503cebaf32989c114c4f419d9",
+                        "size": 16551,
+                        "MD5": "76f4f890eb99671d0b919ac49fe0a5da",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/jei/client/default/jei-client.ini",
                         "path": "config/jei/client/default/jei-client.ini"
                     }
@@ -3340,8 +3340,8 @@
                     "name": "jei-colors.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 1655,
-                        "MD5": "d91575351ff8a83528a98a215b127bdb",
+                        "size": 1639,
+                        "MD5": "b78706e3ef01ab4ce0778923fdd0eec2",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/jei/client/default/jei-colors.ini",
                         "path": "config/jei/client/default/jei-colors.ini"
                     }
@@ -3351,8 +3351,8 @@
                     "name": "jei-debug.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 1174,
-                        "MD5": "da1cc755422f3aa23e559f19828b13f0",
+                        "size": 1138,
+                        "MD5": "48be70d565f6690029a232c834e60071",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/jei/client/default/jei-debug.ini",
                         "path": "config/jei/client/default/jei-debug.ini"
                     }
@@ -3362,8 +3362,8 @@
                     "name": "jei-mod-id-format.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 863,
-                        "MD5": "c886f44e6e70c67b4dec1fd9a14121da",
+                        "size": 847,
+                        "MD5": "ec30a180f6f1cb8c8e4e35809143ec16",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/jei/client/default/jei-mod-id-format.ini",
                         "path": "config/jei/client/default/jei-mod-id-format.ini"
                     }
@@ -3373,8 +3373,8 @@
                     "name": "ingredient-list-mod-sort-order.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 528,
-                        "MD5": "b180b9186214865af866b107d52da11f",
+                        "size": 502,
+                        "MD5": "6033241be017245bd81daf939d7ee010",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/jei/client/ingredient-list-mod-sort-order.ini",
                         "path": "config/jei/client/ingredient-list-mod-sort-order.ini"
                     }
@@ -3384,8 +3384,8 @@
                     "name": "ingredient-list-type-sort-order.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 99,
-                        "MD5": "b863b9cd6f083884cc177ee9888cf9a7",
+                        "size": 95,
+                        "MD5": "cff3eb51d5d7e0bebe1b4de4af83f4df",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/jei/client/ingredient-list-type-sort-order.ini",
                         "path": "config/jei/client/ingredient-list-type-sort-order.ini"
                     }
@@ -3395,8 +3395,8 @@
                     "name": "recipe-category-sort-order.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 1463,
-                        "MD5": "cb369f55713bce915f9e0a2d2c0c3e2c",
+                        "size": 1405,
+                        "MD5": "a467e54597bd25150a996c600f0ab02c",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/jei/client/recipe-category-sort-order.ini",
                         "path": "config/jei/client/recipe-category-sort-order.ini"
                     }
@@ -3406,8 +3406,8 @@
                     "name": "jei-server.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 760,
-                        "MD5": "c1f5437bf7e20ff95a4a00cb7369b21d",
+                        "size": 738,
+                        "MD5": "7702b80cb5ff8e67df019d5de2c506ee",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/jei/server/world/default/jei-server.ini",
                         "path": "config/jei/server/world/default/jei-server.ini"
                     }
@@ -3417,8 +3417,8 @@
                     "name": "lookupHistory.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 667,
-                        "MD5": "2dd2c4e35fd3b27a12262d8bb8a8c6df",
+                        "size": 659,
+                        "MD5": "6b64a0d42ad308632504765cad9c85e3",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/jei/world/local/New World/lookupHistory.ini",
                         "path": "config/jei/world/local/New World/lookupHistory.ini"
                     }
@@ -3439,8 +3439,8 @@
                     "name": "lookupHistory.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 480,
-                        "MD5": "6f323662592a3d161c2266de75f2e57a",
+                        "size": 470,
+                        "MD5": "a2fa0c48564b93feed5c6f23b606c074",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/jei/world/local/New World (1)/lookupHistory.ini",
                         "path": "config/jei/world/local/New World (1)/lookupHistory.ini"
                     }
@@ -3450,8 +3450,8 @@
                     "name": "config.json",
                     "type": "File",
                     "artifact": {
-                        "size": 720,
-                        "MD5": "22b58743792e6760a51d9eb7ab8bf61e",
+                        "size": 719,
+                        "MD5": "3f5735f119dc49f5e9a7974820889113",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/justzoom/config.json",
                         "path": "config/justzoom/config.json"
                     }
@@ -3505,8 +3505,8 @@
                     "name": "lootbeams-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 7006,
-                        "MD5": "f7bdc6ac3a42aa25b26d321997038aed",
+                        "size": 6831,
+                        "MD5": "7ee54cb0b489c705cafc9d4c35415ee9",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/lootbeams-client.toml",
                         "path": "config/lootbeams-client.toml"
                     }
@@ -3516,8 +3516,8 @@
                     "name": "majruszlibrary.json",
                     "type": "File",
                     "artifact": {
-                        "size": 82,
-                        "MD5": "a974aba6545fc87392e49ae3c5dc4e83",
+                        "size": 79,
+                        "MD5": "ac2c219f9103059e4d2fc2d630705cfb",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/majruszlibrary.json",
                         "path": "config/majruszlibrary.json"
                     }
@@ -3527,8 +3527,8 @@
                     "name": "majruszsdifficulty.json",
                     "type": "File",
                     "artifact": {
-                        "size": 22705,
-                        "MD5": "a50e090e30377775e23764ad3ab4b48d",
+                        "size": 21855,
+                        "MD5": "10f3732cbe158ccc8fe68a23780c8e63",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/majruszsdifficulty.json",
                         "path": "config/majruszsdifficulty.json"
                     }
@@ -3538,8 +3538,8 @@
                     "name": "meetyourfight-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 5877,
-                        "MD5": "e7f3b278f31d8f485bc83ffbaf86f975",
+                        "size": 5692,
+                        "MD5": "8c47761ddd2c2548bbab53a423b7d954",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/meetyourfight-common.toml",
                         "path": "config/meetyourfight-common.toml"
                     }
@@ -3549,8 +3549,8 @@
                     "name": "settings.ini",
                     "type": "File",
                     "artifact": {
-                        "size": 1452,
-                        "MD5": "18753ae443123c75636ab3cdd455bbc1",
+                        "size": 1414,
+                        "MD5": "80da4dbb37f7970ad0cc2f153c1b575c",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/mezz_config/client/default/settings.ini",
                         "path": "config/mezz_config/client/default/settings.ini"
                     }
@@ -3560,8 +3560,8 @@
                     "name": "moonlight-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1027,
-                        "MD5": "12be1e89e835cca57c9017fa96f2d7e0",
+                        "size": 1014,
+                        "MD5": "b478ed326c155bb5102695eaf608be47",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/moonlight-client.toml",
                         "path": "config/moonlight-client.toml"
                     }
@@ -3571,8 +3571,8 @@
                     "name": "moonlight-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1023,
-                        "MD5": "00729a29d2b24292a06e174c24a3a831",
+                        "size": 1010,
+                        "MD5": "4eeb1d192bd71a98c4ed178c5e6fc7f0",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/moonlight-common.toml",
                         "path": "config/moonlight-common.toml"
                     }
@@ -3582,8 +3582,8 @@
                     "name": "mosaic_cosmetics-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 34,
-                        "MD5": "8b9459594b795dcc482043c6018b758f",
+                        "size": 32,
+                        "MD5": "f25496a6ffb7b87cccafd7fe0c6836d0",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/mosaic_cosmetics-client.toml",
                         "path": "config/mosaic_cosmetics-client.toml"
                     }
@@ -3593,8 +3593,8 @@
                     "name": "notenoughanimations.json",
                     "type": "File",
                     "artifact": {
-                        "size": 3403,
-                        "MD5": "057dc925356f263ebd9d3b108981168b",
+                        "size": 3300,
+                        "MD5": "0973e9899fc913905fb245ed787d6758",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/notenoughanimations.json",
                         "path": "config/notenoughanimations.json"
                     }
@@ -3604,8 +3604,8 @@
                     "name": "obscure_tooltips-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 5392,
-                        "MD5": "fd12de274d994b9281f426af1291b91a",
+                        "size": 5241,
+                        "MD5": "ccd8453f4a36693d1ccb6899f94dfe7d",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/obscuria/obscure_tooltips-client.toml",
                         "path": "config/obscuria/obscure_tooltips-client.toml"
                     }
@@ -3615,8 +3615,8 @@
                     "name": "oculus.properties",
                     "type": "File",
                     "artifact": {
-                        "size": 254,
-                        "MD5": "a8b5bfce9034ad8c7ddf0f73634e4ef4",
+                        "size": 246,
+                        "MD5": "4270742fe79511ef4381e5a59597e088",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/oculus.properties",
                         "path": "config/oculus.properties"
                     }
@@ -3626,8 +3626,8 @@
                     "name": "ponder-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 619,
-                        "MD5": "e923797057f201aaabb470187e768971",
+                        "size": 599,
+                        "MD5": "1a06166427d7f947bbbd22b09aa2a8df",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/ponder-client.toml",
                         "path": "config/ponder-client.toml"
                     }
@@ -3637,8 +3637,8 @@
                     "name": "README.md",
                     "type": "File",
                     "artifact": {
-                        "size": 2,
-                        "MD5": "81051bcc2cf1bedf378224b0a93e2877",
+                        "size": 1,
+                        "MD5": "68b329da9893e34099c7d8ad5cb9c940",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/README.md",
                         "path": "config/README.md"
                     }
@@ -3648,8 +3648,8 @@
                     "name": "sidebar_buttons.json",
                     "type": "File",
                     "artifact": {
-                        "size": 205,
-                        "MD5": "6b6ae649029a9ee4baae3ac82112fa32",
+                        "size": 192,
+                        "MD5": "50226dcf1b68c34a0daaed60ed176f55",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sidebar_buttons.json",
                         "path": "config/sidebar_buttons.json"
                     }
@@ -3659,8 +3659,8 @@
                     "name": "sophisticatedbackpacks-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 122,
-                        "MD5": "2c6eb54ca9cb7722ec68ffc73667b88b",
+                        "size": 116,
+                        "MD5": "111ceedce24044b002f50efca5134d18",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sophisticatedbackpacks-common.toml",
                         "path": "config/sophisticatedbackpacks-common.toml"
                     }
@@ -3670,8 +3670,8 @@
                     "name": "sophisticatedcore-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 478,
-                        "MD5": "9b192028e54cc9ddfe9b11a23c16fec6",
+                        "size": 467,
+                        "MD5": "fd9e0fc36f2dafa293fce43f553687a8",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sophisticatedcore-client.toml",
                         "path": "config/sophisticatedcore-client.toml"
                     }
@@ -3681,8 +3681,8 @@
                     "name": "sophisticatedcore-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 4036,
-                        "MD5": "0cf3f38024c5d0b91137a798567f7eaf",
+                        "size": 4030,
+                        "MD5": "8a96fde28509fcafd41d24e5109f0a19",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sophisticatedcore-common.toml",
                         "path": "config/sophisticatedcore-common.toml"
                     }
@@ -3747,8 +3747,8 @@
                     "name": "allowed_sounds.properties",
                     "type": "File",
                     "artifact": {
-                        "size": 125336,
-                        "MD5": "432488b223f8ed01582c87a3f0405a09",
+                        "size": 122162,
+                        "MD5": "e413d9c96b59affd50dd9502552810ac",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sound_physics_remastered/allowed_sounds.properties",
                         "path": "config/sound_physics_remastered/allowed_sounds.properties"
                     }
@@ -3758,8 +3758,8 @@
                     "name": "occlusion.properties",
                     "type": "File",
                     "artifact": {
-                        "size": 4831,
-                        "MD5": "65630e0f012205fc8b074e2f90ff89c2",
+                        "size": 4612,
+                        "MD5": "ef12f7566a035cc5cfcf7d689bb70162",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sound_physics_remastered/occlusion.properties",
                         "path": "config/sound_physics_remastered/occlusion.properties"
                     }
@@ -3769,8 +3769,8 @@
                     "name": "reflectivity.properties",
                     "type": "File",
                     "artifact": {
-                        "size": 4713,
-                        "MD5": "a96fdc43367fe049dff56acbf204a79d",
+                        "size": 4500,
+                        "MD5": "0211879a4f4087d41ee036aaabae71df",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sound_physics_remastered/reflectivity.properties",
                         "path": "config/sound_physics_remastered/reflectivity.properties"
                     }
@@ -3780,8 +3780,8 @@
                     "name": "soundphysics.properties",
                     "type": "File",
                     "artifact": {
-                        "size": 5105,
-                        "MD5": "1819a3cbf350b2f03143b7ef400f77f0",
+                        "size": 5006,
+                        "MD5": "09a83aa5801d82fea99bf3e5cb47832f",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sound_physics_remastered/soundphysics.properties",
                         "path": "config/sound_physics_remastered/soundphysics.properties"
                     }
@@ -3791,8 +3791,8 @@
                     "name": "sullysmod-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 214,
-                        "MD5": "fa1223a11a3632709b0d142b98f4af93",
+                        "size": 209,
+                        "MD5": "2e5207c54aee0e69f8a630063cbdbeb5",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sullysmod-client.toml",
                         "path": "config/sullysmod-client.toml"
                     }
@@ -3802,8 +3802,8 @@
                     "name": "sullysmod-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 2229,
-                        "MD5": "c9febbecf272625d48db2a5068fc62c6",
+                        "size": 2162,
+                        "MD5": "a3396c6d14c2ca86e51e61a73ed96427",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/sullysmod-common.toml",
                         "path": "config/sullysmod-common.toml"
                     }
@@ -3813,8 +3813,8 @@
                     "name": "supplementaries-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 9370,
-                        "MD5": "ccf40d87eee58d99460056000c267207",
+                        "size": 9110,
+                        "MD5": "b25fee321fe6c13b5ff6f5a73e8f56a0",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/supplementaries-client.toml",
                         "path": "config/supplementaries-client.toml"
                     }
@@ -3824,8 +3824,8 @@
                     "name": "supplementaries-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 24952,
-                        "MD5": "426e3c999c6f53b82b56a71b40dfb62d",
+                        "size": 24269,
+                        "MD5": "15eba3946317b71104cbf4c7743fbc7d",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/supplementaries-common.toml",
                         "path": "config/supplementaries-common.toml"
                     }
@@ -3835,8 +3835,8 @@
                     "name": "tia.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 262,
-                        "MD5": "1d529a0965b8c140e889ff105a3576e2",
+                        "size": 252,
+                        "MD5": "c3939e3329b7632fb52dc3293c3ef2ee",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/tia.toml",
                         "path": "config/tia.toml"
                     }
@@ -3857,8 +3857,8 @@
                     "name": "trashslot-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 754,
-                        "MD5": "a12f1975f6c6ed25ed1d9d5c468802b7",
+                        "size": 743,
+                        "MD5": "75a37e8cbacda96000fd8af0c0f220a7",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/trashslot-common.toml",
                         "path": "config/trashslot-common.toml"
                     }
@@ -3868,8 +3868,8 @@
                     "name": "treasurebags-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 431,
-                        "MD5": "c960d8448e48e2758ed9bb8d7f8996c0",
+                        "size": 420,
+                        "MD5": "2e539eb93521e2b3fd7ab1544a789cd1",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/treasurebags-common.toml",
                         "path": "config/treasurebags-common.toml"
                     }
@@ -3879,8 +3879,8 @@
                     "name": "treechop-client.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 1625,
-                        "MD5": "d0bac6794125550786a02759e1a0f428",
+                        "size": 1589,
+                        "MD5": "4173ddad654f70fd2ccd768904ccac18",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/treechop-client.toml",
                         "path": "config/treechop-client.toml"
                     }
@@ -3890,8 +3890,8 @@
                     "name": "treechop-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 8869,
-                        "MD5": "981cc64304ed7f887a6888e7f72ffeab",
+                        "size": 8674,
+                        "MD5": "614e7c04ac8cccab812d62711a51cde1",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/treechop-common.toml",
                         "path": "config/treechop-common.toml"
                     }
@@ -3901,8 +3901,8 @@
                     "name": "trender.json",
                     "type": "File",
                     "artifact": {
-                        "size": 47,
-                        "MD5": "d1a51f395693eaa89a5eb99664a97a05",
+                        "size": 44,
+                        "MD5": "57d19d218711f08f8d7ce8c69f21d59f",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/trender.json",
                         "path": "config/trender.json"
                     }
@@ -3912,8 +3912,8 @@
                     "name": "waterconfig.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 686,
-                        "MD5": "d9edd186e72cc3bb9fe08ba502f9c13f",
+                        "size": 677,
+                        "MD5": "70bbcf60930cb35d1983e1da484954a1",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/waterconfig.toml",
                         "path": "config/waterconfig.toml"
                     }
@@ -3923,8 +3923,8 @@
                     "name": "watermedia.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 9807,
-                        "MD5": "fd8829c56477bdd7d4778e45153b9968",
+                        "size": 9598,
+                        "MD5": "e0e76011f9a6baad7717b90a39aabfcb",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/watermedia.toml",
                         "path": "config/watermedia.toml"
                     }
@@ -3934,8 +3934,8 @@
                     "name": "waystones-common.toml",
                     "type": "File",
                     "artifact": {
-                        "size": 6956,
-                        "MD5": "f63942330c8c403974a68d64defaaa15",
+                        "size": 6846,
+                        "MD5": "6c660dd3c39fa04f11ebaf8fb6145354",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/waystones-common.toml",
                         "path": "config/waystones-common.toml"
                     }
@@ -3945,8 +3945,8 @@
                     "name": "yacl.json5",
                     "type": "File",
                     "artifact": {
-                        "size": 37,
-                        "MD5": "0036b155a88e09ab9156d20c87a3b741",
+                        "size": 35,
+                        "MD5": "81d542abb72c4750c7218e0d975e3368",
                         "url": "https://raw.githubusercontent.com/metzablue/fable-studio.distribution/main/files/config/yacl.json5",
                         "path": "config/yacl.json5"
                     }
