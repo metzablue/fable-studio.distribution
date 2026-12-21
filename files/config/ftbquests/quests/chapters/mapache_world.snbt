@@ -1,0 +1,306 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mapache_world"
+	group: "64504904B950242E"
+	id: "37B90052117358DA"
+	images: [{
+		height: 1.5d
+		image: "ftbquests:textures/art/prologo.png"
+		rotation: 0.0d
+		width: 10.0d
+		x: -9.5d
+		y: -6.5d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "75C276F4E376F93C"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "56F18EB1A174B63E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 3
+					id: "1A049BF2B66FB7CA"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				count: 32L
+				id: "609660FF2EF6C9F5"
+				item: { Count: 32, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			title: "consigue 32 de  roble"
+			x: -9.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["75C276F4E376F93C"]
+			id: "0618065C3D987F20"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "6B62B0445A567A1B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 3
+					id: "3F5D9D05A41044B0"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Quiero Piedra"
+			tasks: [{
+				count: 32L
+				id: "4372D75E82C0C092"
+				item: { Count: 32, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			title: "consigue 32 de piedra"
+			x: -9.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0618065C3D987F20"]
+			id: "624947D225E1B6A6"
+			rewards: [
+				{
+					count: 5
+					id: "0C635AC3AEAED919"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					id: "5DACE973CB06EDD2"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				count: 24L
+				id: "2A672391E3FDB4DC"
+				item: { Count: 24, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["75C276F4E376F93C"]
+			id: "4606A274EADB7E6B"
+			rewards: [{
+				count: 2
+				id: "280A66DA1822A33F"
+				item: "coinsje:copper_coin"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2920939C96B80D56"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7A59B55345F6209E"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3C6CF78EFE6F80D7"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "herramientas pobres"
+			x: -11.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4606A274EADB7E6B"]
+			hide_until_deps_visible: true
+			id: "487176531E5BBA2A"
+			rewards: [{
+				count: 2
+				id: "3B3F5135F7EA28C8"
+				item: "coinsje:copper_coin"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6FBB2F0DEDC937E1"
+					item: {
+						Count: 1
+						id: "minecraft:stone_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "562073F64032CCA8"
+					item: {
+						Count: 1
+						id: "minecraft:stone_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4024DC0970E659AF"
+					item: {
+						Count: 1
+						id: "minecraft:stone_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "herramientas economicas"
+			x: -11.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["624947D225E1B6A6"]
+			id: "69B40556B0575701"
+			rewards: [
+				{
+					count: 2
+					id: "6EC2B4E4E0AE63D4"
+					item: "coinsje:iron_coin"
+					type: "item"
+				}
+				{
+					id: "71560D1CDA65B610"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				count: 32L
+				id: "2E40CD10687D6D24"
+				item: { Count: 32, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["69B40556B0575701"]
+			icon: "meetyourfight:fossil_bait"
+			id: "083B11F518B1A06F"
+			rewards: [
+				{
+					count: 15
+					id: "436670E261F5A3B5"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 15
+					id: "07EA4EC9ACC430A5"
+					item: "coinsje:iron_coin"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "6CD7FBA0FDD40772"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					id: "4D38261BAB772127"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "meetyourfight:swampjaw"
+				id: "671E42E356E76EFD"
+				type: "kill"
+				value: 1L
+			}]
+			x: -9.5d
+			y: 1.0d
+		}
+		{
+			id: "0DE1203D49AD3F5B"
+			tasks: [
+				{
+					id: "1422F51836D82FC5"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0CF5E0A8D2F93E80"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "79A906A6EB837311"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -11.0d
+			y: -2.0d
+		}
+	]
+	title: "mapache world "
+}

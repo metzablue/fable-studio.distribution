@@ -1,0 +1,188 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dungeons"
+	group: "64504904B950242E"
+	id: "17CC3ED1E80C562B"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: "irons_spellbooks:magic_cloth"
+			id: "15766AECFAB1D17B"
+			tasks: [{
+				id: "498F355D7A037A8C"
+				structure: "irons_spellbooks:evoker_fort"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "iceandfire:gorgon_head"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "276F0504C65151C8"
+			tasks: [{
+				id: "2C4B2949894685A0"
+				structure: "iceandfire:gorgon_temple"
+				type: "structure"
+			}]
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			icon: "minecraft:skeleton_skull"
+			id: "7607AD4DCA5EAA1E"
+			tasks: [{
+				id: "7FE8E262573F60B7"
+				structure: "iceandfire:graveyard"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			id: "26894195771CB4E2"
+			tasks: [{
+				icon: "minecraft:crying_obsidian"
+				id: "59A410F6B7B28B82"
+				structure: "minecraft:ruined_portal"
+				type: "structure"
+			}]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			id: "7D1EAA561C6EB69D"
+			tasks: [{
+				icon: "minecraft:deepslate_tiles"
+				id: "7E9254B40A07F17F"
+				structure: "alexscaves:abyssal_ruins"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			id: "6D65CD4F8179C519"
+			tasks: [{
+				id: "61DA1C76F87C36A9"
+				structure: "alexscaves:acid_pit"
+				type: "structure"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			id: "646D7420724C8401"
+			tasks: [{
+				icon: "minecraft:cake"
+				id: "1123C91715C58429"
+				structure: "alexscaves:cake_cave"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			id: "6F61EC7F198C7410"
+			tasks: [{
+				icon: "alexscaves:dinosaur_nugget"
+				id: "5ED9FEC362D32C61"
+				structure: "alexscaves:dino_bowl"
+				type: "structure"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			id: "1B274D720ECC8E48"
+			tasks: [{
+				icon: "alexscaves:radon_lamp_orange"
+				id: "502223DE24BC82C0"
+				structure: "alexscaves:donut_arch"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			id: "3AFD0A5B09AAFA36"
+			tasks: [{
+				icon: "minecraft:gray_concrete"
+				id: "44DB00444B4C1C29"
+				structure: "alexscaves:ferrocave"
+				type: "structure"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			id: "44C1A1CD27F429BA"
+			tasks: [{
+				icon: "alexscaves:volcanic_core"
+				id: "5067FF9839B7352C"
+				structure: "alexscaves:volcano"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			id: "5CCBE905AC2408CC"
+			tasks: [{
+				icon: "call_of_yucutan:mayan_calendar"
+				id: "144E3724C9A7304E"
+				structure: "call_of_yucutan:deadly_crypt"
+				type: "structure"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			id: "4B89557128F61DD0"
+			tasks: [{
+				icon: "call_of_yucutan:undead_warrior_spawn_egg"
+				id: "6011F0A2C3BC7257"
+				structure: "call_of_yucutan:overgrown_temple"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "2D91A62280044A64"
+			tasks: [{
+				icon: "minecraft:sculk"
+				id: "5547252734622F9B"
+				structure: "minecraft:ancient_city"
+				type: "structure"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			id: "4592EE86A2842FFA"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "minecraft:iron_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "1B320E03DAE6B7BA"
+				structure: "minecraft:mansion"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+	title: "dungeons"
+}

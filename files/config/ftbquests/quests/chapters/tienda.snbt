@@ -1,0 +1,52 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "tienda"
+	group: "7266F8DB957FA82C"
+	id: "3A4B5FE4B84C1926"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: "irons_spellbooks:arcane_essence"
+			id: "14310C907D03A031"
+			require_sequential_tasks: false
+			rewards: [{
+				count: 32
+				id: "13393E83FFA6E82C"
+				item: "irons_spellbooks:arcane_essence"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 5L
+				id: "52074A8408924DB5"
+				item: { Count: 5, id: "coinsje:iron_coin" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			id: "25CBD3922FEC4798"
+			rewards: [{
+				count: 5
+				id: "5EBAAFA94177C993"
+				item: "majruszsdifficulty:cloth"
+				type: "item"
+			}]
+			tasks: [{
+				id: "30AADF3F3D43E662"
+				item: "coinsje:iron_coin"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+	]
+	title: "tienda"
+}
