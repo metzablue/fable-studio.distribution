@@ -56,6 +56,18 @@ function scanDirectory(directory, type) {
 
 scanDirectory(path.join(FILES_DIR, 'mods'), 'mods')
 scanDirectory(path.join(FILES_DIR, 'config'), 'config')
+const watermediaPath = 'mods/watermedia_binaries-3.0.4.jar'
+
+modules.push({
+    id: 'fable:watermedia.binaries',
+    name: 'WaterMedia Binaries',
+    type: 'File',
+    artifact: {
+        size: 152516392,
+        url: 'https://github.com/metzablue/fable-studio.distribution/releases/download/v1.0.0/watermedia_binaries-3.0.4.jar',
+        path: watermediaPath
+    }
+})
 
 const distribution = {
     version: '1.0.0',
